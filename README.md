@@ -107,28 +107,14 @@ The dataset tracks survival information for breast cancer patients who underwent
 
 ---
 
+
 ## 📈 Key Insights
 - ✅ Most patients survived **5 years or longer** after surgery.  
 - ⚠️ Higher **axillary lymph node counts** strongly correlate with lower survival rates.  
 - 🕰️ **Age** has a moderate effect but is less predictive than lymph node count.  
 
 ---
-
-## ▶️ How to Run Locally
-To run this project on your machine:
-
-```bash
-# 1️⃣ Clone the Repository
-git clone https://github.com/your-username/haberman-eda.git
-cd haberman-eda
-
-# 2️⃣ Install Required Dependencies
-pip install pandas numpy matplotlib seaborn jupyter
-
-# 3️⃣ Launch the Jupyter Notebook
-jupyter notebook habermanEDA_project.ipynb
-
-💡 Tip:
+##💡 Tip:
 If you want to regenerate all visualizations from scratch, make sure haberman.csv is in the same folder as the notebook.
 Then in Jupyter, go to Kernel → Restart & Run All.
 
@@ -164,4 +150,19 @@ Data science practitioners worldwide for visual inspiration
 📬 Connect
 If you found this project helpful:
 ⭐ Star this repo on GitHub
+
+
+## ▶️ How to Run Locally
+To run this project on your machine:
+
+```bash
+# 1️⃣ Clone the Repository
+git clone https://github.com/your-username/haberman-eda.git
+cd haberman-eda
+
+# 2️⃣ Install Required Dependencies
+pip install pandas numpy matplotlib seaborn jupyter
+
+# 3️⃣ Launch the Jupyter Notebook
+jupyter notebook habermanEDA_project.ipynb
 
