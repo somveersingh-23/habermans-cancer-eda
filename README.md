@@ -1,99 +1,167 @@
-Haberman Survival Dataset - Exploratory Data Analysis (EDA)
-📌 Project Overview
-This project performs an Exploratory Data Analysis on the Haberman Survival Dataset, which contains data about breast cancer patients who underwent surgery.
-The primary goal is to understand the data, explore relationships between variables, and visualize survival patterns of patients.
+<!-- README.md for Haberman EDA -->
+<h1 align="center">🩺 Haberman Survival Dataset — Exploratory Data Analysis (EDA)</h1>
 
-📂 Dataset Information
-Source: UCI Machine Learning Repository - Haberman's Survival Dataset
+<p align="center">
+  <strong>Understand survival patterns of breast cancer patients after surgery — visualized & explained.</strong>
+</p>
 
-Columns:
+<p align="center">
+  <img src="https://img.shields.io/badge/Python-3.8%2B-blue?style=flat-square" alt="Python">
+  <img src="https://img.shields.io/badge/Pandas-%E2%89%A512.0-lightgrey?style=flat-square" alt="Pandas">
+  <img src="https://img.shields.io/badge/Seaborn-Plotting-orange?style=flat-square" alt="Seaborn">
+  <img src="https://img.shields.io/badge/Notebook-Jupyter-yellow?style=flat-square" alt="Jupyter">
+</p>
 
-age — Age of the patient at the time of operation (in years)
+---
 
-operation_year — Year of the operation (year - 1900)
+## 📌 Project Overview
+This repository contains an <strong>Exploratory Data Analysis (EDA)</strong> of the <strong>Haberman Survival Dataset</strong>.  
+The dataset tracks survival information for breast cancer patients who underwent surgery.  
 
-axillary_lymph_node — Number of positive axillary lymph nodes detected
+**Primary Goals:**  
+- 📊 Explore the dataset structure and cleanliness  
+- 📈 Visualize feature distributions and relationships  
+- 🔍 Highlight features linked to 5-year survival outcomes  
 
-survival_status — Patient survival status:
+---
 
-1 → survived 5 years or longer
+## 📂 Dataset Information (Quick View)
+**Source:** UCI Machine Learning Repository — <em>Haberman's Survival Dataset</em>
 
-2 → died within 5 years
+<table>
+  <thead>
+    <tr>
+      <th align="left">Column</th>
+      <th align="left">Meaning</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><code>age</code></td>
+      <td>Age of patient at time of operation (years)</td>
+    </tr>
+    <tr>
+      <td><code>operation_year</code></td>
+      <td>Year of operation (year - 1900)</td>
+    </tr>
+    <tr>
+      <td><code>axillary_lymph_node</code></td>
+      <td>Number of positive axillary lymph nodes detected</td>
+    </tr>
+    <tr>
+      <td><code>survival_status</code></td>
+      <td>
+        1 → survived 5 years or longer<br>
+        2 → died within 5 years
+      </td>
+    </tr>
+  </tbody>
+</table>
 
-🛠️ Technologies Used
-Python 3
+---
 
-Pandas → Data manipulation
+## 🛠️ Technologies Used
+- 🐍 **Python 3**  
+- 📦 **Pandas** — data loading & manipulation  
+- ➗ **NumPy** — numeric operations  
+- 🎨 **Matplotlib & Seaborn** — visualization  
+- 📓 **Jupyter Notebook** — interactive exploration  
 
-NumPy → Numerical computations
+---
 
-Matplotlib & Seaborn → Data visualization
+## 📊 Analysis Performed
+<details>
+<summary>Click to expand — Analysis Steps</summary>
 
-📊 Analysis Performed
-Data Cleaning & Preprocessing
+### 1️⃣ Data Cleaning & Preprocessing
+- Renamed columns for clarity  
+- Checked for missing/invalid values  
+- Inspected dataset shape & basic statistics  
 
-Renaming columns for clarity
+### 2️⃣ Univariate Analysis
+- Histograms for feature distributions (`age`, `operation_year`, `axillary_lymph_node`)  
+- Box plots for outlier detection  
 
-Checking for missing values
+### 3️⃣ Bivariate Analysis
+- Pair plots & scatter plots to compare variables  
+- Color coding by `survival_status` for better separation  
 
-Understanding dataset shape & distribution
+### 4️⃣ Multivariate Analysis
+- Combined feature relationships using pairplots & jointplots with survival status as hue  
 
-Univariate Analysis
+</details>
 
-Histograms to check distributions of each feature
+---
 
-Box plots to identify outliers
+## 📸 Sample Visuals
+> Images are stored in `haberman_plots/` — ensure these files are present in the repo.
 
-Bivariate Analysis
+**📍 Histogram — Age Distribution**  
+<img src="haberman_plots/plot_1.png" width="500">
 
-Pair plots to visualize relationships between variables
+**📍 Box Plot — Axillary Lymph Nodes**  
+<img src="haberman_plots/plot_2.png" width="500">
 
-Survival status comparison plots
+**📍 Pair Plot — All Features**  
+<img src="haberman_plots/plot_3.png" width="500">
 
-Multivariate Analysis
+---
 
-Relationship between all variables with survival status as hue
+## 📈 Key Insights
+- ✅ Most patients survived **5 years or longer** after surgery.  
+- ⚠️ Higher **axillary lymph node counts** strongly correlate with lower survival rates.  
+- 🕰️ **Age** has a moderate effect but is less predictive than lymph node count.  
 
-📈 Key Insights
-Most patients in the dataset survived 5 years or longer after surgery.
+---
 
-Number of axillary lymph nodes is a strong indicator of survival chances — higher counts are linked with lower survival rates.
+## ▶️ How to Run Locally
+To run this project on your machine:
 
-Age has a less direct but noticeable effect on survival.
-
-▶️ How to Run
-Clone the repository:
-
-bash
-Copy
-Edit
+```bash
+# 1️⃣ Clone the Repository
 git clone https://github.com/your-username/haberman-eda.git
 cd haberman-eda
-Install dependencies:
 
-bash
-Copy
-Edit
-pip install pandas numpy matplotlib seaborn
-Run the Jupyter Notebook:
+# 2️⃣ Install Required Dependencies
+pip install pandas numpy matplotlib seaborn jupyter
 
-bash
-Copy
-Edit
+# 3️⃣ Launch the Jupyter Notebook
 jupyter notebook habermanEDA_project.ipynb
-📌 References
-UCI ML Repository
 
-Python, Pandas, Matplotlib, Seaborn documentation
+💡 Tip:
+If you want to regenerate all visualizations from scratch, make sure haberman.csv is in the same folder as the notebook.
+Then in Jupyter, go to Kernel → Restart & Run All.
 
+🧾 Files in this Repo
+File/Folder	Description
+habermanEDA_project.ipynb	Main notebook containing the EDA & visualizations
+haberman.csv	Dataset file (if included)
+haberman_plots/	Exported .png plot images used in the README
+README.md	This documentation file
 
+📌 References & Data Source
+📄 Dataset: UCI Machine Learning Repository — Haberman's Survival Dataset
 
+📚 Documentation:
 
+Pandas Docs
 
+NumPy Docs
 
+Matplotlib Docs
 
+Seaborn Docs
 
+🌟 Acknowledgements
+Special thanks to:
 
+UCI Machine Learning Repository for providing the dataset
 
+Open-source contributors maintaining the Python data stack
 
+Data science practitioners worldwide for visual inspiration
+
+📬 Connect
+If you found this project helpful:
+⭐ Star this repo on GitHub
 
